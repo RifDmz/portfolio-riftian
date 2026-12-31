@@ -84,7 +84,7 @@ export const projects: ProjectItem[] = [
     ],
     visuals: [
       {
-        src: '/assets/projects/sidakk-app.png',
+        src: './assets/projects/sidakk-app.png',
         caption: {
           id: 'Dashboard fasilitator pengelolaan kredensial & penerbitan SK pada prototipe lokal (100% data simulasi fiktif).',
           en: 'Facilitator dashboard for nursing credentialing & SK issuance captured locally (100% fictitious demo data).',
@@ -93,7 +93,7 @@ export const projects: ProjectItem[] = [
         aspect: 'desktop',
       },
       {
-        src: '/assets/projects/rspc-burn-portal.png',
+        src: './assets/projects/rspc-burn-portal.png',
         caption: {
           id: 'Portal RSPC-BURN sebagai titik masuk terpadu menuju SIDAKK, SIRAJIN, dan SIPPI di LAN rumah sakit.',
           en: 'RSPC-BURN unified intranet portal launching SIDAKK, SIRAJIN, and SIPPI.',
@@ -193,7 +193,7 @@ export const projects: ProjectItem[] = [
     ],
     visuals: [
       {
-        src: '/assets/projects/sirajin-app.png',
+        src: './assets/projects/sirajin-app.png',
         caption: {
           id: 'Dashboard utama SIRAJIN mengelola jadwal 14 ruangan, analitik beban kerja, dan rekap insentif (data presentasi fiktif).',
           en: 'SIRAJIN main dashboard managing 14-ward rosters, workload analytics, and incentive recaps (fictitious presentation data).',
@@ -293,7 +293,7 @@ export const projects: ProjectItem[] = [
     ],
     visuals: [
       {
-        src: '/assets/projects/sippi-app.png',
+        src: './assets/projects/sippi-app.png',
         caption: {
           id: 'Dashboard utama SIPPI menampilkan modul Observasi, Audit Lingkungan, Kepatuhan APD, Surveilans Harian, dan Ringkasan Bundle (database uji bersih, 0 data pasien asli).',
           en: 'SIPPI main dashboard featuring Observation, Environmental Audit, PPE Compliance, Daily Surveillance, and Bundle Summary (clean test DB, 0 real patient data).',
@@ -386,7 +386,7 @@ export const projects: ProjectItem[] = [
     ],
     visuals: [
       {
-        src: '/assets/projects/emr-dashboard.png',
+        src: './assets/projects/emr-dashboard.png',
         caption: {
           id: 'Tampilan simulasi modul EMR/SIMRS untuk unit Kamar Operasi (OK), Hemodialisa, dan Gizi menggunakan 100% data dummy (0 data pasien asli).',
           en: 'Simulated EMR/SIMRS clinical module view covering Operating Room (OK), Hemodialysis, and Nutrition using 100% dummy data.',
@@ -479,7 +479,7 @@ export const projects: ProjectItem[] = [
     ],
     visuals: [
       {
-        src: '/assets/projects/konsultask-dashboard.png',
+        src: './assets/projects/konsultask-dashboard.png',
         caption: {
           id: 'Dashboard Statistik Founder KonsulTask menampilkan total order, pemasukan, tren bulanan, dan pembagian dana (data simulasi).',
           en: 'KonsulTask Founder Statistics Dashboard displaying order totals, revenue trends, and fund distribution (simulated data).',
@@ -571,7 +571,7 @@ export const projects: ProjectItem[] = [
     ],
     visuals: [
       {
-        src: '/assets/projects/galerima-template.png',
+        src: './assets/projects/galerima-template.png',
         caption: {
           id: 'Preview kalibrasi pemetaan 6 slot foto ke template cetak 1365×2048 px dengan overlay transparan.',
           en: 'Calibrated 6-slot photo composition preview mapped onto a 1365×2048 px transparent print overlay.',
@@ -661,7 +661,7 @@ export const projects: ProjectItem[] = [
     ],
     visuals: [
       {
-        src: '/assets/projects/solusam-dashboard.jpg',
+        src: './assets/projects/solusam-dashboard.jpg',
         caption: {
           id: 'Dashboard web SOLUSAM menampilkan ringkasan transaksi, total berat sampah, uang masuk/keluar, dan transaksi terbaru (data uji).',
           en: 'SOLUSAM web dashboard summarizing transaction totals, weight metrics, cashflow, and recent entries (test data).',
@@ -670,7 +670,7 @@ export const projects: ProjectItem[] = [
         aspect: 'desktop',
       },
       {
-        src: '/assets/projects/solusam-data.jpg',
+        src: './assets/projects/solusam-data.jpg',
         caption: {
           id: 'Modul master Data Sampah dengan harga beli, harga jual, satuan, dan kalkulasi margin otomatis.',
           en: 'Master item catalog featuring purchase price, selling price, unit of measure, and automatic margin calculation.',
@@ -756,7 +756,7 @@ export const projects: ProjectItem[] = [
     ],
     visuals: [
       {
-        src: '/assets/projects/maskuy-mobile.png',
+        src: './assets/projects/maskuy-mobile.png',
         caption: {
           id: 'Tampilan aplikasi Flutter MASKUY yang dijalankan langsung dari source code lokal pada viewport mobile.',
           en: 'MASKUY Flutter mobile app built and captured directly from local source code on a mobile viewport.',
@@ -842,7 +842,7 @@ export const projects: ProjectItem[] = [
     ],
     visuals: [
       {
-        src: '/assets/projects/mujaer-dashboard.png',
+        src: './assets/projects/mujaer-dashboard.png',
         caption: {
           id: 'Pratinjau antarmuka mobile Monitoring Mujaer (simulasi data sensor pH, suhu, TDS & riwayat). APK lengkap tersedia di Google Drive.',
           en: 'Monitoring Mujaer mobile UI preview (simulated pH, temperature, TDS & history). Full APK available on Google Drive.',
@@ -931,7 +931,7 @@ export const projects: ProjectItem[] = [
     ],
     visuals: [
       {
-        src: '/assets/projects/watric-hardware.jpg',
+        src: './assets/projects/watric-hardware.jpg',
         caption: {
           id: 'Foto perangkat keras asli WATRIC: modul ESP32, sensor pH (BNC), dan TDS Meter v1.0 dalam boks pelindung tahan air.',
           en: 'Actual WATRIC hardware enclosure containing ESP32, BNC pH sensor module, and TDS Meter v1.0.',
@@ -940,7 +940,7 @@ export const projects: ProjectItem[] = [
         aspect: 'photo',
       },
       {
-        src: '/assets/projects/watric-poster.png',
+        src: './assets/projects/watric-poster.png',
         caption: {
           id: 'Poster tim pengembang proyek WATRIC (Telkom University Purwokerto).',
           en: 'WATRIC engineering team showcase poster (Telkom University Purwokerto).',
@@ -1117,7 +1117,7 @@ export const projects: ProjectItem[] = [
     ],
     visuals: [
       {
-        src: '/assets/projects/pixora-web.png',
+        src: './assets/projects/pixora-web.png',
         caption: {
           id: 'Halaman utama storefront Web Pixora Studio (tangkapan langsung dari server PHP lokal). APK mobile tersedia di Google Drive.',
           en: 'Pixora Studio Web storefront captured live from local PHP server. Companion Flutter APK available on Google Drive.',
@@ -1198,7 +1198,7 @@ export const projects: ProjectItem[] = [
     apkDriveLabel: 'Radit_SmartHome_Release.apk',
     visuals: [
       {
-        src: '/assets/projects/radit-mobile.png',
+        src: './assets/projects/radit-mobile.png',
         caption: {
           id: 'Antarmuka aplikasi Flutter Radit Smart Home (tangkapan build lokal).',
           en: 'Radit Smart Home Flutter interface captured from local build.',
@@ -1275,7 +1275,7 @@ export const projects: ProjectItem[] = [
     repoUrl: 'https://github.com/RifDmz/monitoring-hidroponik-web',
     visuals: [
       {
-        src: '/assets/projects/hidroponik-web.png',
+        src: './assets/projects/hidroponik-web.png',
         caption: {
           id: 'Tampilan dashboard Monitoring Nutrisi Hidroponik dijalankan lokal dengan pembacaan pH, TDS, suhu air, dan suhu ruangan.',
           en: 'Hydroponics Nutrient Monitoring dashboard captured live locally displaying pH, TDS, water temp, and room temp.',
@@ -1353,7 +1353,7 @@ export const projects: ProjectItem[] = [
     repoUrl: 'https://github.com/RifDmz/lansia-monitoring-system',
     visuals: [
       {
-        src: '/assets/projects/lansia-web.png',
+        src: './assets/projects/lansia-web.png',
         caption: {
           id: 'Dashboard LansiaCare menampilkan suhu tubuh, detak jantung (MAX30100), SpO2, status jatuh, dan orientasi pitch/roll (dummy demo).',
           en: 'LansiaCare dashboard showing body temperature, heart rate (MAX30100), SpO2, fall status, and pitch/roll orientation (dummy demo).',

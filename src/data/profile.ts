@@ -51,8 +51,8 @@ export const profile: ProfileData = {
   phone: '+62 882-1491-0467',
   linkedin: 'https://www.linkedin.com/in/rifdmz/',
   github: 'https://github.com/RifDmz',
-  cvUrl: '/assets/cv/CV_Riftian_Dimas_Adriano.pdf',
-  photoUrl: '/assets/profile/riftian-portrait.jpg',
+  cvUrl: './assets/cv/CV_Riftian_Dimas_Adriano.pdf',
+  photoUrl: './assets/profile/riftian-portrait.jpg',
   summary: {
     id: 'Lulusan S1 Informatika Telkom University Purwokerto (IPK 3,82/4,00; lulus 7 semester) yang berpengalaman membangun aplikasi web fullstack, ekosistem sistem internal rumah sakit (RSPC-BURN & EMR/SIMRS), aplikasi mobile Flutter offline-first, integrasi REST API & database relasional/cloud, serta sistem IoT real-time. Fokus menerjemahkan kebutuhan operasional bisnis menjadi solusi perangkat lunak yang stabil, terukur, dan mudah dipelihara.',
     en: 'Informatics graduate from Telkom University Purwokerto (GPA 3.82/4.00; completed in 7 semesters) experienced in fullstack web engineering, hospital internal ecosystems (RSPC-BURN & EMR/SIMRS), offline-first Flutter mobile apps, REST API & relational/cloud databases, and real-time IoT systems. Dedicated to translating operational needs into reliable, scalable, maintainable software.',

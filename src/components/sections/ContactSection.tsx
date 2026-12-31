@@ -13,7 +13,7 @@ export const ContactSection: React.FC = () => {
       className="scroll-mt-20 relative flex min-h-[72svh] items-center justify-center overflow-hidden bg-[#02122f] py-24 text-[#f0ecdd]"
     >
       <img
-        src="/assets/art/toc-storm.jpg"
+        src="./assets/art/toc-storm.jpg"
         alt=""
         aria-hidden="true"
         className="pointer-events-none absolute inset-0 h-full w-full object-cover opacity-75"

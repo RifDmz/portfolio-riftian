@@ -45,7 +45,7 @@ export const ChapterTocSection: React.FC = () => {
     >
       {/* Bespoke Deep Storm/Oxford Atmospheric Myth Backdrop */}
       <img
-        src="/assets/art/toc-storm.jpg"
+        src="./assets/art/toc-storm.jpg"
         alt=""
         aria-hidden="true"
         className="pointer-events-none absolute inset-0 h-full w-full object-cover opacity-85"

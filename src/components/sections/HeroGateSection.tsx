@@ -17,7 +17,7 @@ export const HeroGateSection: React.FC = () => {
     >
       {/* Bespoke Moonlight × Kamen Rider Myth Framed Backdrop */}
       <img
-        src="/assets/art/cover-myth.jpg"
+        src="./assets/art/cover-myth.jpg"
         alt=""
         aria-hidden="true"
         className="pointer-events-none absolute inset-0 h-full w-full object-cover opacity-95 transition-opacity dark:opacity-25"
